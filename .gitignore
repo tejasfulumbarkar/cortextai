@@ -2,9 +2,9 @@
 /backend/gateway/node_modules/
 
 # Environment variables
-/backend/gateway/.env
-/backend/gateway/.env.*
-!/backend/gateway/.env.example
+.env
+.env.*
+!.env.example
 
 # Logs
 /backend/gateway/logs/
