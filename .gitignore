@@ -1,0 +1,40 @@
+# Dependencies
+/backend/gateway/node_modules/
+
+# Environment variables
+/backend/gateway/.env
+/backend/gateway/.env.*
+!/backend/gateway/.env.example
+
+# Logs
+/backend/gateway/logs/
+/backend/gateway/*.log
+/backend/gateway/npm-debug.log*
+/backend/gateway/yarn-debug.log*
+/backend/gateway/yarn-error.log*
+
+# Runtime data
+/backend/gateway/pids/
+/backend/gateway/*.pid
+/backend/gateway/*.pid.lock
+
+# Coverage and build output
+/backend/gateway/coverage/
+/backend/gateway/.nyc_output/
+/backend/gateway/dist/
+/backend/gateway/build/
+
+# Cache and temporary files
+/backend/gateway/.cache/
+/backend/gateway/.temp/
+/backend/gateway/.tmp/
+/backend/gateway/*.tgz
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Project concepts
+/concepts/
