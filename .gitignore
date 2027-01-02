@@ -1,6 +1,7 @@
 # Dependencies
 /backend/gateway/node_modules/
 node_modules/
+/backend/services/auth/serviceAccountKey.json
 
 # Environment variables
 .env
